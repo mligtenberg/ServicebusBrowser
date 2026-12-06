@@ -81,7 +81,7 @@
     "@nx/workspace": "23.1.0",
     "@schematics/angular": "22.0.7",
     "@storybook/addon-a11y": "^10.5.2",
-    "@storybook/addon-vitest": "^10.5.2",
+    "@storybook/addon-vitest": "^10.6.2",
     "@storybook/angular": "^10.5.2",
     "@storybook/angular-vite": "^10.5.2",
     "@swc-node/register": "1.11.1",
