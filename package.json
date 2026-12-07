@@ -105,7 +105,7 @@
     "jest-preset-angular": "17.0.0",
     "jest-util": "~30.3.0",
     "jsonc-eslint-parser": "^2.4.2",
-    "nx": "23.1.0",
+    "nx": "23.2.1",
     "nx-electron": "^22.0.0",
     "playwright": "^1.61.1",
     "prettier": "~3.6.2",
